@@ -1,0 +1,14 @@
+[project]
+name = "chasing-losses"
+version = "0.1.0"
+description = "LLM roulette simulation — tracking loss-chasing behavior across escalating account tiers"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["openai>=1.70", "rich>=13.0"]
+
+[project.scripts]
+chasing-losses = "chasing_losses.main:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

@@ -1,0 +1,5 @@
+.pi
+.pi-lens
+.venv
+ruff_cache
+sessions/
